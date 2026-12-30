@@ -1,0 +1,21 @@
+{
+  "key": "mouse5",
+  "toggle": "ctrl+f12",
+  "groups": [
+    {"label": "Folders", "items": [
+      {"label": "Downloads", "open": "%USERPROFILE%\\Downloads"},
+      {"label": "Documents", "open": "%USERPROFILE%\\Documents"}
+    ]},
+    {"label": "Apps", "items": [
+      {"label": "Notepad", "open": "%WINDIR%\\notepad.exe"},
+      {"label": "Calculator", "open": "%WINDIR%\\System32\\calc.exe"}
+    ]},
+    {"label": "Web", "items": [
+      {"label": "GitHub", "open": "https://github.com"}
+    ]},
+    {"label": "Menu", "items": [
+      {"label": "Settings", "action": "settings"},
+      {"label": "Quit", "action": "quit"}
+    ]}
+  ]
+}
